@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Site</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #f4f4f4;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #007BFF, #00d4ff);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* MENU */
+nav {
+  background: #222;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #00d4ff;
+}
+
+/* SECTIONS */
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* BOTÃO */
+button {
+  background: #007BFF;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* INPUT */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* FOOTER */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Bernardo</h1>
+  <p>Meu site pessoal 🚀</p>
+</header>
+
+<nav>
+  <a href="#sobre">Sobre</a>
+  <a href="#servicos">Serviços</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="sobre">
+  <div class="card">
+    <h2>Sobre mim</h2>
+    <p>Olá! Sou Bernardo e estou a aprender a criar sites. Este é o meu primeiro projeto profissional.</p>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="card">
+    <h2>Serviços</h2>
+    <p>✔ Criação de sites básicos</p>
+    <p>✔ Design simples</p>
+    <p>✔ Edição de conteúdo</p>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="card">
+    <h2>Contacto</h2>
+    <form onsubmit="enviarMensagem(event)">
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu email" required>
+      <textarea placeholder="Sua mensagem"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+    <p id="msg"></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Bernardo | Todos os direitos reservados</p>
+</footer>
+
+<script>
+function enviarMensagem(e) {
+  e.preventDefault();
+  document.getElementById("msg").innerText = "Mensagem enviada com sucesso!";
+}
+</script>
+
+</body>
+</html>
